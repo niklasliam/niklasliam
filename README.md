@@ -1,6 +1,6 @@
 # Hi, I'm Niklas Mosbach
 
-I study Games Programming in Munich and I'm looking for a **working student position in C++ or C#**. I like working on player controls and building tools that make it easier to put a level together.
+I study Games Programming in Munich and I develope projects with passion, using C# and C++. I like working on gameplay systems and building tools that make developing easier.
 
 **[Watch gameplay and technical demos on my portfolio →](https://niklasliam.github.io/?en)** · [Deutsche Version](https://niklasliam.github.io/)
 
