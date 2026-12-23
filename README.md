@@ -1,6 +1,6 @@
 # Hi, I'm Niklas Mosbach
 
-I study Games Programming in Munich and I develope projects with passion, using C# and C++. I like working on gameplay systems and building tools that make developing easier.
+I study Games Programming in Munich and build games in C# and C++. I especially enjoy working on gameplay systems and creating tools that make everyday tasks easier for other developers.
 
 **[Watch gameplay and technical demos on my portfolio →](https://niklasliam.github.io/?en)** · [Deutsche Version](https://niklasliam.github.io/)
 
@@ -20,7 +20,7 @@ For this solo horror game, I wrote a terrain generator that splits the work acro
 
 ### [Overnight](https://github.com/niklasliam/Overnight) · Unreal Engine / C++
 
-Checking your phone means standing still on a dark street. I built the phone, player controller, intro and menus. The [player controller](https://github.com/niklasliam/Overnight/blob/main/Code/Source/ProjectOvernightCharacter.cpp) handles the switch between walking and using the phone.
+After a night out, a young woman tries to get home safely. I built the [player controller](https://github.com/niklasliam/Overnight/blob/main/Code/Source/ProjectOvernightCharacter.cpp), intro and menus, along with an in-game phone for reading messages, checking the map and calling a taxi.
 
 ### More of my work
 
